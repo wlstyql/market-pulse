@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28T20:55:54.478088+00:00",
+  "as_of": "2026-11-29T02:05:24.432990+00:00",
   "complete": true,
   "errors": {
     "usPayrolls": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden",
@@ -15,11 +15,11 @@
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrchange": {
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
@@ -32,7 +32,7 @@
       "source": "Yahoo Finance GC=F"
     },
     "goldprice": {
-      "as_of": "2026-11-28T20:55:26+00:00",
+      "as_of": "2026-11-29T02:04:57+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -52,11 +52,11 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "nand7change": {
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "DRAMeXchange daily captured session averages"
     },
     "nandchange": {
-      "as_of": "2026-11-28",
+      "as_of": "2026-11-29",
       "source": "DRAMeXchange daily captured session averages"
     },
     "netliquidity": {
@@ -97,7 +97,7 @@
     "copperchange": -16.93,
     "copperprice": 5.517,
     "ddr7change": -2.54,
-    "ddrchange": -7.59,
+    "ddrchange": -7.45,
     "ddrprice": 76.625,
     "goldchange": -9.99,
     "goldprice": 3650.0,
