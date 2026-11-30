@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30T01:24:23.057203+00:00",
+  "as_of": "2026-11-30T11:36:08.068525+00:00",
   "complete": true,
   "errors": {
     "usPayrolls": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden",
@@ -7,11 +7,11 @@
   },
   "metadata": {
     "copperchange": {
-      "as_of": "2026-11-30T01:13:55+00:00",
+      "as_of": "2026-11-30T05:00:00+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "copperprice": {
-      "as_of": "2026-11-30T01:13:55+00:00",
+      "as_of": "2026-11-30T05:00:00+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
@@ -23,7 +23,7 @@
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
-      "as_of": "2026-11-27",
+      "as_of": "2026-11-30",
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldchange": {
@@ -32,7 +32,7 @@
       "source": "Yahoo Finance GC=F"
     },
     "goldprice": {
-      "as_of": "2026-11-30T01:23:29+00:00",
+      "as_of": "2026-11-30T11:35:29+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -76,7 +76,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-11-27T23:59:59+00:00",
+      "as_of": "2026-11-30T11:20:16+00:00",
       "source": "CNN unofficial endpoint"
     },
     "usrate": {
@@ -84,36 +84,36 @@
       "source": "New York Fed - target range upper bound"
     },
     "wtichange": {
-      "as_of": "2026-11-30T01:13:55+00:00",
+      "as_of": "2026-11-30T05:00:00+00:00",
       "source": "Yahoo Finance CL=F"
     },
     "wtiprice": {
-      "as_of": "2026-11-30T01:13:55+00:00",
+      "as_of": "2026-11-30T05:00:00+00:00",
       "source": "Yahoo Finance CL=F"
     }
   },
   "pending": [],
   "values": {
-    "copperchange": -13.18,
-    "copperprice": 5.607,
-    "ddr7change": -2.39,
-    "ddrchange": -7.45,
-    "ddrprice": 76.625,
+    "copperchange": -13.42,
+    "copperprice": 5.5915,
+    "ddr7change": -3.03,
+    "ddrchange": -8.06,
+    "ddrprice": 76.125,
     "goldchange": -9.99,
-    "goldprice": 3717.75,
+    "goldprice": 3687.0,
     "krbuffett": 159.08,
     "krdir": 1,
-    "krfear": 14.4,
+    "krfear": 17.5,
     "krrate": 3.25,
-    "nand7change": 0.0,
-    "nandchange": 4.33,
+    "nand7change": 0.3,
+    "nandchange": 4.65,
     "netliquidity": 5829.706,
     "usbuffett": 244.0,
     "uscorecpi": 2.87,
     "uscorecpi3m": 3.75,
     "usfear": 24.89,
     "usrate": 4.0,
-    "wtichange": -20.39,
-    "wtiprice": 82.89
+    "wtichange": -19.65,
+    "wtiprice": 83.66
   }
 }
