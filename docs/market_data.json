@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T01:48:46.773361+00:00",
+  "as_of": "2026-12-05T10:43:15.561807+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-05T01:48:16+00:00",
+      "as_of": "2026-12-05T10:42:46+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -36,7 +36,7 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "krfear": {
-      "as_of": "2026-12-03T00:00:00+00:00",
+      "as_of": "2026-12-04T00:00:00+00:00",
       "source": "자체 산출 KOSPI 심리지수 (20일 모멘텀·이평선·RSI·변동성)"
     },
     "krrate": {
@@ -102,15 +102,15 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -11.35,
-    "copperprice": 5.6765,
+    "copperchange": -12.88,
+    "copperprice": 5.578,
     "ddr7change": -4.08,
     "ddrchange": -10.01,
     "ddrprice": 73.5,
     "goldprice": 3795.149902,
-    "krbuffett": 177.88,
+    "krbuffett": 168.82,
     "krdir": 1,
-    "krfear": 48.1,
+    "krfear": 43.3,
     "krrate": 3.25,
     "nand7change": 0.3,
     "nandchange": 2.99,
@@ -124,7 +124,7 @@
     "usrate": 4.0,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -5.73,
-    "wtiprice": 83.07
+    "wtichange": -5.64,
+    "wtiprice": 83.15
   }
 }
