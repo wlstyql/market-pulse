@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T19:04:39.576199+00:00",
+  "as_of": "2026-12-05T01:48:46.773361+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -12,11 +12,11 @@
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrchange": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-04T19:04:15+00:00",
+      "as_of": "2026-12-05T01:48:16+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -44,11 +44,11 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "nand7change": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "DRAMeXchange daily captured session averages"
     },
     "nandchange": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-05",
       "source": "DRAMeXchange daily captured session averages"
     },
     "netliquidity": {
@@ -68,7 +68,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-04T18:58:45+00:00",
+      "as_of": "2026-12-04T23:59:54+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -102,12 +102,12 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -11.53,
-    "copperprice": 5.6645,
+    "copperchange": -11.35,
+    "copperprice": 5.6765,
     "ddr7change": -4.08,
-    "ddrchange": -10.28,
+    "ddrchange": -10.01,
     "ddrprice": 73.5,
-    "goldprice": 3770.340088,
+    "goldprice": 3795.149902,
     "krbuffett": 177.88,
     "krdir": 1,
     "krfear": 48.1,
@@ -118,13 +118,13 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.87,
     "uscorecpi3m": 3.75,
-    "usfear": 40.26,
+    "usfear": 39.83,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.0,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -5.52,
-    "wtiprice": 83.26
+    "wtichange": -5.73,
+    "wtiprice": 83.07
   }
 }
