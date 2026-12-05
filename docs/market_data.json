@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05T10:43:15.561807+00:00",
+  "as_of": "2026-12-05T19:15:46.474236+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-05T10:42:46+00:00",
+      "as_of": "2026-12-05T19:15:17+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -66,6 +66,10 @@
     "uscorecpi3m": {
       "as_of": "2026-10-01",
       "source": "BLS CUSR0000SA0L1E"
+    },
+    "uscorecpimom": {
+      "as_of": "2026-11-10",
+      "source": "Investing.com actual release"
     },
     "usfear": {
       "as_of": "2026-12-04T23:59:54+00:00",
@@ -118,6 +122,7 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.87,
     "uscorecpi3m": 3.75,
+    "uscorecpimom": 0.3,
     "usfear": 39.83,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
