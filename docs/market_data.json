@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T08:53:14.246260+00:00",
+  "as_of": "2026-12-06T17:52:51.545790+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-06T08:52:48+00:00",
+      "as_of": "2026-12-06T17:52:18+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
