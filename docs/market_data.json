@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-07T00:14:37.471387+00:00",
+  "as_of": "2026-12-07T08:22:15.287630+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
     "copperchange": {
-      "as_of": "2026-12-07T00:04:07+00:00",
+      "as_of": "2026-12-07T05:00:00+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "copperprice": {
-      "as_of": "2026-12-07T00:04:07+00:00",
+      "as_of": "2026-12-07T05:00:00+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
@@ -20,15 +20,15 @@
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
-      "as_of": "2026-12-04",
+      "as_of": "2026-12-07",
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-07T00:13:49+00:00",
+      "as_of": "2026-12-07T08:21:20+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
-      "as_of": "2026-12-04T00:00:00+00:00",
+      "as_of": "2026-12-07T00:00:00+00:00",
       "source": "Gookjang - Korea Buffett indicator"
     },
     "krdir": {
@@ -36,7 +36,7 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "krfear": {
-      "as_of": "2026-12-04T00:00:00+00:00",
+      "as_of": "2026-12-07T00:00:00+00:00",
       "source": "자체 산출 KOSPI 심리지수 (20일 모멘텀·이평선·RSI·변동성)"
     },
     "krrate": {
@@ -96,28 +96,28 @@
       "source": "BLS LNS14000000"
     },
     "wtichange": {
-      "as_of": "2026-12-07T00:04:05+00:00",
+      "as_of": "2026-12-07T05:00:00+00:00",
       "source": "Yahoo Finance CL=F"
     },
     "wtiprice": {
-      "as_of": "2026-12-07T00:04:05+00:00",
+      "as_of": "2026-12-07T05:00:00+00:00",
       "source": "Yahoo Finance CL=F"
     }
   },
   "pending": [],
   "values": {
-    "copperchange": -8.23,
-    "copperprice": 5.706,
-    "ddr7change": -3.45,
-    "ddrchange": -9.05,
-    "ddrprice": 73.5,
-    "goldprice": 3818.669922,
+    "copperchange": -9.67,
+    "copperprice": 5.6165,
+    "ddr7change": -3.78,
+    "ddrchange": -9.36,
+    "ddrprice": 73.25,
+    "goldprice": 3793.340088,
     "krbuffett": 168.82,
     "krdir": 1,
-    "krfear": 43.3,
+    "krfear": 44.4,
     "krrate": 3.25,
-    "nand7change": 0.0,
-    "nandchange": 2.99,
+    "nand7change": 0.42,
+    "nandchange": 3.43,
     "netliquidity": 5774.197,
     "usbuffett": 244.0,
     "uscorecpi": 2.87,
@@ -129,7 +129,7 @@
     "usrate": 4.0,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -8.41,
-    "wtiprice": 83.19
+    "wtichange": -7.01,
+    "wtiprice": 84.46
   }
 }
