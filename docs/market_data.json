@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-13T02:55:28.106320+00:00",
+  "as_of": "2026-12-13T17:44:44.807397+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -29,7 +29,7 @@
       "source": "Yahoo Finance GC=F"
     },
     "goldprice": {
-      "as_of": "2026-12-13T02:54:57+00:00",
+      "as_of": "2026-12-13T17:43:59+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -111,8 +111,8 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -14.11,
-    "copperprice": 5.389,
+    "copperchange": -12.92,
+    "copperprice": 5.464,
     "ddr7change": -3.91,
     "ddrchange": -11.16,
     "ddrprice": 70.625,
