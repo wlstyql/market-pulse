@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-16T12:25:39.954605+00:00",
+  "as_of": "2026-12-16T21:45:00.023121+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -29,7 +29,7 @@
       "source": "Yahoo Finance GC=F"
     },
     "goldprice": {
-      "as_of": "2026-12-16T12:25:05+00:00",
+      "as_of": "2026-12-16T21:44:06+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -41,7 +41,7 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "krfear": {
-      "as_of": "2026-12-16T00:00:00+00:00",
+      "as_of": "2026-12-15T00:00:00+00:00",
       "source": "자체 산출 KOSPI 심리지수 (20일 모멘텀·이평선·RSI·변동성)"
     },
     "krrate": {
@@ -73,7 +73,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-16T12:06:31+00:00",
+      "as_of": "2026-12-16T21:27:09+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -85,7 +85,7 @@
       "source": "BLS CES0000000001"
     },
     "usrate": {
-      "as_of": "2026-12-14T00:00:00+00:00",
+      "as_of": "2026-12-15T00:00:00+00:00",
       "source": "New York Fed - target range upper bound"
     },
     "usunemployment": {
@@ -107,16 +107,16 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -10.96,
-    "copperprice": 5.34,
+    "copperchange": -11.0,
+    "copperprice": 5.338,
     "ddr7change": -5.03,
     "ddrchange": -13.7,
     "ddrprice": 68.5,
     "goldchange": -6.04,
-    "goldprice": 3657.100098,
+    "goldprice": 3659.449951,
     "krbuffett": 162.51,
     "krdir": 1,
-    "krfear": 37.6,
+    "krfear": 35.7,
     "krrate": 3.25,
     "nand7change": 0.41,
     "nandchange": 2.07,
@@ -124,13 +124,13 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 22.06,
+    "usfear": 22.57,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -9.96,
-    "wtiprice": 77.18
+    "wtichange": -8.07,
+    "wtiprice": 78.8
   }
 }
