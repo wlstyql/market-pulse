@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T09:51:13.870051+00:00",
+  "as_of": "2026-12-17T16:36:06.508951+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -29,7 +29,7 @@
       "source": "Yahoo Finance GC=F"
     },
     "goldprice": {
-      "as_of": "2026-12-17T09:50:37+00:00",
+      "as_of": "2026-12-17T16:35:38+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -41,7 +41,7 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "krfear": {
-      "as_of": "2026-12-17T00:00:00+00:00",
+      "as_of": "2026-12-16T00:00:00+00:00",
       "source": "자체 산출 KOSPI 심리지수 (20일 모멘텀·이평선·RSI·변동성)"
     },
     "krrate": {
@@ -73,7 +73,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-17T09:33:16+00:00",
+      "as_of": "2026-12-17T16:30:22+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -85,7 +85,7 @@
       "source": "BLS CES0000000001"
     },
     "usrate": {
-      "as_of": "2026-12-15T00:00:00+00:00",
+      "as_of": "2026-12-16T00:00:00+00:00",
       "source": "New York Fed - target range upper bound"
     },
     "usunemployment": {
@@ -107,16 +107,16 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -8.47,
-    "copperprice": 5.47,
-    "ddr7change": -5.06,
-    "ddrchange": -14.06,
-    "ddrprice": 68.0,
+    "copperchange": -8.43,
+    "copperprice": 5.4725,
+    "ddr7change": -5.76,
+    "ddrchange": -14.69,
+    "ddrprice": 67.5,
     "goldchange": -6.04,
-    "goldprice": 3682.620117,
+    "goldprice": 3677.050049,
     "krbuffett": 163.23,
     "krdir": 1,
-    "krfear": 38.2,
+    "krfear": 34.2,
     "krrate": 3.25,
     "nand7change": 0.41,
     "nandchange": 2.07,
@@ -124,13 +124,13 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 22.57,
+    "usfear": 31.2,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -7.79,
-    "wtiprice": 79.31
+    "wtichange": -6.02,
+    "wtiprice": 80.83
   }
 }
