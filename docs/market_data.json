@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17T16:36:06.508951+00:00",
+  "as_of": "2026-12-17T21:14:21.684266+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -29,7 +29,7 @@
       "source": "Yahoo Finance GC=F"
     },
     "goldprice": {
-      "as_of": "2026-12-17T16:35:38+00:00",
+      "as_of": "2026-12-17T21:13:38+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -73,7 +73,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-17T16:30:22+00:00",
+      "as_of": "2026-12-17T20:59:59+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -107,13 +107,13 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -8.43,
-    "copperprice": 5.4725,
+    "copperchange": -8.13,
+    "copperprice": 5.49,
     "ddr7change": -5.76,
     "ddrchange": -14.69,
     "ddrprice": 67.5,
     "goldchange": -6.04,
-    "goldprice": 3677.050049,
+    "goldprice": 3699.699951,
     "krbuffett": 163.23,
     "krdir": 1,
     "krfear": 34.2,
@@ -124,13 +124,13 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 31.2,
+    "usfear": 31.8,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -6.02,
-    "wtiprice": 80.83
+    "wtichange": -6.28,
+    "wtiprice": 80.61
   }
 }
