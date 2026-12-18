@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-18T00:39:24.008805+00:00",
+  "as_of": "2026-12-18T06:36:29.802653+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
     "copperchange": {
-      "as_of": "2026-12-18T00:26:46+00:00",
+      "as_of": "2026-12-18T05:00:00+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "copperprice": {
-      "as_of": "2026-12-18T00:26:46+00:00",
+      "as_of": "2026-12-18T05:00:00+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
@@ -20,16 +20,11 @@
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
-    "goldchange": {
-      "as_of": "2026-12-10T05:00:00+00:00",
-      "carried_forward": true,
-      "source": "Yahoo Finance GC=F"
-    },
     "goldprice": {
-      "as_of": "2026-12-18T00:38:38+00:00",
+      "as_of": "2026-12-18T06:35:38+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -73,7 +68,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-17T23:59:52+00:00",
+      "as_of": "2026-12-18T01:00:00+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -97,26 +92,25 @@
       "source": "BLS LNS14000000"
     },
     "wtichange": {
-      "as_of": "2026-12-18T00:28:49+00:00",
+      "as_of": "2026-12-18T05:00:00+00:00",
       "source": "Yahoo Finance CL=F"
     },
     "wtiprice": {
-      "as_of": "2026-12-18T00:28:49+00:00",
+      "as_of": "2026-12-18T05:00:00+00:00",
       "source": "Yahoo Finance CL=F"
     }
   },
   "pending": [],
   "values": {
-    "copperchange": -8.39,
-    "copperprice": 5.4745,
-    "ddr7change": -4.42,
-    "ddrchange": -14.5,
-    "ddrprice": 67.5,
-    "goldchange": -6.04,
-    "goldprice": 3691.090088,
+    "copperchange": -3.53,
+    "copperprice": 5.46,
+    "ddr7change": -5.13,
+    "ddrchange": -15.14,
+    "ddrprice": 67.0,
+    "goldprice": 3672.560059,
     "krbuffett": 163.23,
     "krdir": 1,
-    "krfear": 39.4,
+    "krfear": 44.0,
     "krrate": 3.25,
     "nand7change": 0.41,
     "nandchange": 2.07,
@@ -124,13 +118,13 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 32.03,
+    "usfear": 31.97,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -6.37,
-    "wtiprice": 80.53
+    "wtichange": -3.22,
+    "wtiprice": 80.58
   }
 }
