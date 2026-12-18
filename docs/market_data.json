@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-17T21:14:21.684266+00:00",
+  "as_of": "2026-12-18T00:39:24.008805+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
     "copperchange": {
-      "as_of": "2026-12-17T05:00:00+00:00",
+      "as_of": "2026-12-18T00:26:46+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "copperprice": {
-      "as_of": "2026-12-17T05:00:00+00:00",
+      "as_of": "2026-12-18T00:26:46+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrchange": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
@@ -29,11 +29,11 @@
       "source": "Yahoo Finance GC=F"
     },
     "goldprice": {
-      "as_of": "2026-12-17T21:13:38+00:00",
+      "as_of": "2026-12-18T00:38:38+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
-      "as_of": "2026-12-17T00:00:00+00:00",
+      "as_of": "2026-12-18T00:00:00+00:00",
       "source": "Gookjang - Korea Buffett indicator"
     },
     "krdir": {
@@ -41,7 +41,7 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "krfear": {
-      "as_of": "2026-12-16T00:00:00+00:00",
+      "as_of": "2026-12-18T00:00:00+00:00",
       "source": "자체 산출 KOSPI 심리지수 (20일 모멘텀·이평선·RSI·변동성)"
     },
     "krrate": {
@@ -49,15 +49,15 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "nand7change": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "DRAMeXchange daily captured session averages"
     },
     "nandchange": {
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "DRAMeXchange daily captured session averages"
     },
     "netliquidity": {
-      "as_of": "2026-12-09T00:00:00+00:00",
+      "as_of": "2026-12-16T00:00:00+00:00",
       "source": "FRED WALCL - WTREGEN - RRPONTSYD (USD billions)"
     },
     "usbuffett": {
@@ -73,7 +73,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-17T20:59:59+00:00",
+      "as_of": "2026-12-17T23:59:52+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -97,40 +97,40 @@
       "source": "BLS LNS14000000"
     },
     "wtichange": {
-      "as_of": "2026-12-17T05:00:00+00:00",
+      "as_of": "2026-12-18T00:28:49+00:00",
       "source": "Yahoo Finance CL=F"
     },
     "wtiprice": {
-      "as_of": "2026-12-17T05:00:00+00:00",
+      "as_of": "2026-12-18T00:28:49+00:00",
       "source": "Yahoo Finance CL=F"
     }
   },
   "pending": [],
   "values": {
-    "copperchange": -8.13,
-    "copperprice": 5.49,
-    "ddr7change": -5.76,
-    "ddrchange": -14.69,
+    "copperchange": -8.39,
+    "copperprice": 5.4745,
+    "ddr7change": -4.42,
+    "ddrchange": -14.5,
     "ddrprice": 67.5,
     "goldchange": -6.04,
-    "goldprice": 3699.699951,
+    "goldprice": 3691.090088,
     "krbuffett": 163.23,
     "krdir": 1,
-    "krfear": 34.2,
+    "krfear": 39.4,
     "krrate": 3.25,
     "nand7change": 0.41,
     "nandchange": 2.07,
-    "netliquidity": 5875.307,
+    "netliquidity": 5890.132,
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 31.8,
+    "usfear": 32.03,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -6.28,
-    "wtiprice": 80.61
+    "wtichange": -6.37,
+    "wtiprice": 80.53
   }
 }
