@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18T18:55:35.156917+00:00",
+  "as_of": "2026-12-18T22:48:34.478835+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-18T18:55:09+00:00",
+      "as_of": "2026-12-18T22:47:40+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -67,8 +67,12 @@
       "as_of": "2026-11-01",
       "source": "BLS CUSR0000SA0L1E"
     },
+    "uscorecpimom": {
+      "as_of": "2026-12-10",
+      "source": "Investing.com actual release"
+    },
     "usfear": {
-      "as_of": "2026-12-18T18:47:45+00:00",
+      "as_of": "2026-12-18T22:31:24+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -102,12 +106,12 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -3.47,
-    "copperprice": 5.463,
+    "copperchange": -3.41,
+    "copperprice": 5.4665,
     "ddr7change": -5.13,
     "ddrchange": -15.14,
     "ddrprice": 67.0,
-    "goldprice": 3656.459961,
+    "goldprice": 3657.75,
     "krbuffett": 166.79,
     "krdir": 1,
     "krfear": 38.2,
@@ -118,13 +122,14 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 40.54,
+    "uscorecpimom": 0.2,
+    "usfear": 40.43,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -2.61,
-    "wtiprice": 81.09
+    "wtichange": -2.65,
+    "wtiprice": 81.05
   }
 }
