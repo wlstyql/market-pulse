@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-19T22:10:08.522870+00:00",
+  "as_of": "2026-12-20T00:58:42.450813+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -12,11 +12,11 @@
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrchange": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-19T22:09:30+00:00",
+      "as_of": "2026-12-20T00:58:00+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -44,11 +44,11 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "nand7change": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "source": "DRAMeXchange daily captured session averages"
     },
     "nandchange": {
-      "as_of": "2026-12-19",
+      "as_of": "2026-12-20",
       "source": "DRAMeXchange daily captured session averages"
     },
     "netliquidity": {
@@ -66,10 +66,6 @@
     "uscorecpi3m": {
       "as_of": "2026-11-01",
       "source": "BLS CUSR0000SA0L1E"
-    },
-    "uscorecpimom": {
-      "as_of": "2026-12-10",
-      "source": "Investing.com actual release"
     },
     "usfear": {
       "as_of": "2026-12-18T23:59:51+00:00",
@@ -109,7 +105,7 @@
     "copperchange": -4.89,
     "copperprice": 5.383,
     "ddr7change": -5.13,
-    "ddrchange": -14.92,
+    "ddrchange": -14.79,
     "ddrprice": 67.0,
     "goldprice": 3657.75,
     "krbuffett": 166.78,
@@ -122,7 +118,6 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "uscorecpimom": 0.2,
     "usfear": 40.43,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
