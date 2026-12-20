@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T00:58:42.450813+00:00",
+  "as_of": "2026-12-20T06:21:01.993260+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-20T00:58:00+00:00",
+      "as_of": "2026-12-20T06:20:31+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -102,8 +102,8 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -4.89,
-    "copperprice": 5.383,
+    "copperchange": -3.7,
+    "copperprice": 5.45,
     "ddr7change": -5.13,
     "ddrchange": -14.79,
     "ddrprice": 67.0,
@@ -124,7 +124,7 @@
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": -2.41,
-    "wtiprice": 81.25
+    "wtichange": -3.09,
+    "wtiprice": 80.69
   }
 }
