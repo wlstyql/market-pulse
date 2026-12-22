@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T16:46:52.243972+00:00",
+  "as_of": "2026-12-22T21:58:34.752090+00:00",
   "complete": true,
   "errors": {},
   "metadata": {
@@ -24,7 +24,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-22T16:46:07+00:00",
+      "as_of": "2026-12-22T21:58:07+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -68,7 +68,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-22T16:39:35+00:00",
+      "as_of": "2026-12-22T21:41:28+00:00",
       "source": "CNN unofficial endpoint"
     },
     "uspayroll3m": {
@@ -102,12 +102,12 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -0.3,
-    "copperprice": 5.4605,
+    "copperchange": 0.04,
+    "copperprice": 5.479,
     "ddr7change": -4.35,
     "ddrchange": -16.06,
     "ddrprice": 66.0,
-    "goldprice": 3595.100098,
+    "goldprice": 3599.189941,
     "krbuffett": 171.3,
     "krdir": 1,
     "krfear": 57.0,
@@ -118,13 +118,13 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 43.43,
+    "usfear": 44.11,
     "uspayroll3m": 47.0,
     "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
-    "wtichange": 0.67,
-    "wtiprice": 84.54
+    "wtichange": 0.64,
+    "wtiprice": 84.52
   }
 }
