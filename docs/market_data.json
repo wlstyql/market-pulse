@@ -1,7 +1,10 @@
 {
-  "as_of": "2026-12-25T22:55:55.758341+00:00",
+  "as_of": "2026-12-26T03:00:50.583183+00:00",
   "complete": true,
-  "errors": {},
+  "errors": {
+    "usPayrolls": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden",
+    "usUnemployment": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden"
+  },
   "metadata": {
     "copperchange": {
       "as_of": "2026-12-24T14:30:00+00:00",
@@ -12,11 +15,11 @@
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrchange": {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
@@ -24,7 +27,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-25T22:55:12+00:00",
+      "as_of": "2026-12-26T03:00:13+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -44,11 +47,11 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "nand7change": {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "DRAMeXchange daily captured session averages"
     },
     "nandchange": {
-      "as_of": "2026-12-25",
+      "as_of": "2026-12-26",
       "source": "DRAMeXchange daily captured session averages"
     },
     "netliquidity": {
@@ -71,25 +74,9 @@
       "as_of": "2026-12-24T23:59:55+00:00",
       "source": "CNN unofficial endpoint"
     },
-    "uspayroll3m": {
-      "as_of": "2026-11-01",
-      "source": "BLS CES0000000001"
-    },
-    "uspayrollchange": {
-      "as_of": "2026-11-01",
-      "source": "BLS CES0000000001"
-    },
     "usrate": {
       "as_of": "2026-12-23T00:00:00+00:00",
       "source": "New York Fed - target range upper bound"
-    },
-    "usunemployment": {
-      "as_of": "2026-11-01",
-      "source": "BLS LNS14000000"
-    },
-    "usunemployment3m": {
-      "as_of": "2026-11-01",
-      "source": "BLS LNS14000000"
     },
     "wtichange": {
       "as_of": "2026-12-24T14:30:00+00:00",
@@ -105,7 +92,7 @@
     "copperchange": 1.72,
     "copperprice": 5.455,
     "ddr7change": -3.17,
-    "ddrchange": -16.56,
+    "ddrchange": -16.29,
     "ddrprice": 64.875,
     "goldprice": 3636.98999,
     "krbuffett": 169.51,
@@ -119,11 +106,7 @@
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
     "usfear": 54.29,
-    "uspayroll3m": 47.0,
-    "uspayrollchange": -6.0,
     "usrate": 4.25,
-    "usunemployment": 4.0,
-    "usunemployment3m": -0.1,
     "wtichange": -1.37,
     "wtiprice": 80.93
   }
