@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-26T20:54:31.360651+00:00",
+  "as_of": "2026-12-27T00:50:01.263436+00:00",
   "complete": true,
   "errors": {
     "usPayrolls": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden",
@@ -15,11 +15,11 @@
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrchange": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "source": "DRAMeXchange daily captured session averages"
     },
     "ddrprice": {
@@ -27,7 +27,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-26T20:53:44+00:00",
+      "as_of": "2026-12-27T00:49:15+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -47,11 +47,11 @@
       "source": "한국은행 기준금리 변경 이력"
     },
     "nand7change": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "source": "DRAMeXchange daily captured session averages"
     },
     "nandchange": {
-      "as_of": "2026-12-26",
+      "as_of": "2026-12-27",
       "source": "DRAMeXchange daily captured session averages"
     },
     "netliquidity": {
@@ -92,7 +92,7 @@
     "copperchange": 1.72,
     "copperprice": 5.455,
     "ddr7change": -3.17,
-    "ddrchange": -16.29,
+    "ddrchange": -15.33,
     "ddrprice": 64.875,
     "goldprice": 3636.98999,
     "krbuffett": 169.51,
