@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27T19:47:44.920724+00:00",
+  "as_of": "2026-12-27T23:55:30.719929+00:00",
   "complete": true,
   "errors": {
     "usPayrolls": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden",
@@ -7,11 +7,11 @@
   },
   "metadata": {
     "copperchange": {
-      "as_of": "2026-12-24T14:30:00+00:00",
+      "as_of": "2026-12-27T23:45:02+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "copperprice": {
-      "as_of": "2026-12-24T14:30:00+00:00",
+      "as_of": "2026-12-27T23:45:02+00:00",
       "source": "Yahoo Finance HG=F"
     },
     "ddr7change": {
@@ -27,7 +27,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-27T19:47:16+00:00",
+      "as_of": "2026-12-27T23:54:46+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -79,22 +79,22 @@
       "source": "New York Fed - target range upper bound"
     },
     "wtichange": {
-      "as_of": "2026-12-24T14:30:00+00:00",
+      "as_of": "2026-12-27T23:45:02+00:00",
       "source": "Yahoo Finance CL=F"
     },
     "wtiprice": {
-      "as_of": "2026-12-24T14:30:00+00:00",
+      "as_of": "2026-12-27T23:45:02+00:00",
       "source": "Yahoo Finance CL=F"
     }
   },
   "pending": [],
   "values": {
-    "copperchange": 2.8,
-    "copperprice": 5.5125,
+    "copperchange": 0.55,
+    "copperprice": 5.5475,
     "ddr7change": -3.17,
     "ddrchange": -15.33,
     "ddrprice": 64.875,
-    "goldprice": 3636.98999,
+    "goldprice": 3626.399902,
     "krbuffett": 169.51,
     "krdir": 1,
     "krfear": 59.3,
@@ -107,7 +107,7 @@
     "uscorecpi3m": 3.56,
     "usfear": 54.29,
     "usrate": 4.25,
-    "wtichange": -1.73,
-    "wtiprice": 80.63
+    "wtichange": -3.25,
+    "wtiprice": 80.38
   }
 }
