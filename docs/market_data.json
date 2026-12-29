@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T18:01:58.765999+00:00",
+  "as_of": "2026-12-29T23:39:08.839699+00:00",
   "complete": true,
   "errors": {
     "usPayrolls": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden",
@@ -27,7 +27,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2026-12-29T18:01:24+00:00",
+      "as_of": "2026-12-29T23:38:24+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -71,7 +71,7 @@
       "source": "BLS CUSR0000SA0L1E"
     },
     "usfear": {
-      "as_of": "2026-12-29T17:55:16+00:00",
+      "as_of": "2026-12-29T23:21:04+00:00",
       "source": "CNN unofficial endpoint"
     },
     "usrate": {
@@ -89,12 +89,12 @@
   },
   "pending": [],
   "values": {
-    "copperchange": -1.58,
-    "copperprice": 5.43,
+    "copperchange": -1.51,
+    "copperprice": 5.4335,
     "ddr7change": -3.6,
     "ddrchange": -16.97,
     "ddrprice": 63.625,
-    "goldprice": 3549.47998,
+    "goldprice": 3543.449951,
     "krbuffett": 166.34,
     "krdir": 1,
     "krfear": 47.3,
@@ -105,9 +105,9 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
-    "usfear": 49.8,
+    "usfear": 49.17,
     "usrate": 4.25,
-    "wtichange": -4.51,
-    "wtiprice": 79.33
+    "wtichange": -5.28,
+    "wtiprice": 78.69
   }
 }
