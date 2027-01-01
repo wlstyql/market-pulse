@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01T17:25:35.900892+00:00",
+  "as_of": "2027-01-01T23:38:38.726071+00:00",
   "complete": true,
   "errors": {
     "buffettKR": "ValueError: 범위 밖 데이터 (0.0)",
@@ -29,7 +29,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2027-01-01T17:24:59+00:00",
+      "as_of": "2027-01-01T23:38:00+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
