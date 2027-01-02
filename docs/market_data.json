@@ -1,10 +1,9 @@
 {
-  "as_of": "2027-01-02T06:16:25.164600+00:00",
+  "as_of": "2027-01-02T13:52:32.654169+00:00",
   "complete": true,
   "errors": {
     "buffettKR": "ValueError: 범위 밖 데이터 (0.0)",
-    "krBuffett": "ValueError: 범위 밖 데이터 (0.0)",
-    "usPayrolls": "FRED TimeoutError: The read operation timed out; BLS ValueError: invalid or stale timestamp; Investing: HTTP Error 403: Forbidden"
+    "krBuffett": "ValueError: 범위 밖 데이터 (0.0)"
   },
   "metadata": {
     "copperchange": {
@@ -28,7 +27,7 @@
       "source": "DRAMeXchange DDR4 16Gb 3200 session average"
     },
     "goldprice": {
-      "as_of": "2027-01-02T06:15:30+00:00",
+      "as_of": "2027-01-02T13:52:01+00:00",
       "source": "Gold API XAU spot"
     },
     "krbuffett": {
@@ -72,9 +71,21 @@
       "as_of": "2026-11-01",
       "source": "BLS CUSR0000SA0L1E"
     },
+    "uscorecpimom": {
+      "as_of": "2026-12-10",
+      "source": "Investing.com actual release"
+    },
     "usfear": {
       "as_of": "2027-01-01T01:00:00+00:00",
       "source": "CNN unofficial endpoint"
+    },
+    "uspayroll3m": {
+      "as_of": "2026-12-04",
+      "source": "Investing.com actual release"
+    },
+    "uspayrollchange": {
+      "as_of": "2026-12-04",
+      "source": "Investing.com actual release"
     },
     "usrate": {
       "as_of": "2026-12-30T00:00:00+00:00",
@@ -115,7 +126,10 @@
     "usbuffett": 244.0,
     "uscorecpi": 2.93,
     "uscorecpi3m": 3.56,
+    "uscorecpimom": 0.2,
     "usfear": 40.69,
+    "uspayroll3m": 62.7,
+    "uspayrollchange": -6.0,
     "usrate": 4.25,
     "usunemployment": 4.0,
     "usunemployment3m": -0.1,
